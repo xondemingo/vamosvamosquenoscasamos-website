@@ -1,6 +1,7 @@
 .video-container {
-    padding: 56.25% 0 0 0;
     position: relative;
+    aspect-ratio: 16 / 9;
+    max-width: 800px;
 }
 
 .video-container_video {
